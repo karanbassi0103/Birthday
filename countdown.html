@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Countdown to Aditi's Birthday 🎂</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onclick="spawnHeart(event)">
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="countdown.html">Countdown</a> |
+  <a href="messages.html">Messages</a> |
+  <a href="balloons.html">Balloons</a> |
+  <a href="game.html">Game</a> |
+  <a href="guestbook.html">Guestbook</a> |
+  <a href="gallery.html">Gallery</a>
+</nav>
+
+<h1>Countdown to Your Special Day 🎉</h1>
+<h2 id="countdown"></h2>
+<button onclick="toggleMusic()">Play/Pause Music 🎵</button>
+
+<script src="script.js"></script>
+<script>
+createConfetti();
+startCountdown("February 09, 2026 00:00:00", "countdown");
+</script>
+</body>
+</html>

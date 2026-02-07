@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Catch the Heart Game ❤️</title>
+<link rel="stylesheet" href="style.css">
+<style>
+#gameArea { width:100%; height:80vh; position:relative; background:linear-gradient(to top, #fad0c4,#ff9a9e);}
+.heartGame { position:absolute; font-size:2em; cursor:pointer; }
+#score { font-size:1.5em; margin:10px;}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="countdown.html">Countdown</a> |
+  <a href="messages.html">Messages</a> |
+  <a href="balloons.html">Balloons</a> |
+  <a href="game.html">Game</a> |
+  <a href="guestbook.html">Guestbook</a> |
+  <a href="gallery.html">Gallery</a>
+</nav>
+
+<h1>Catch the Hearts ❤️</h1>
+<div id="score">Score: 0</div>
+<div id="gameArea"></div>
+<button onclick="toggleMusic()">Play/Pause Music 🎵</button>
+
+<script src="script.js"></script>
+<script>
+let score=0;
+const area=document.getElementById('gameArea');
+function spawnGameHeart(){
+  const h=document.createElement('div');
+  h.className='heartGame';
+  h.style.left=Math.random()*(area.clientWidth-50)+'px';
+  h.style.top=Math.random()*(area.clientHeight-50)+'px';
+  h.innerText='💖';
+  h.onclick=function(){ score++; document.getElementById('score').innerText='Score: '+score; h.remove(); spawnGameHeart();}
+  area.appendChild(h);
+}
+createConfetti();
+spawnGameHeart();
+</script>
+</body>
+</html>

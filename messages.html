@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Love Messages for Aditi 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onclick="spawnHeart(event)">
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="countdown.html">Countdown</a> |
+  <a href="messages.html">Messages</a> |
+  <a href="balloons.html">Balloons</a> |
+  <a href="game.html">Game</a> |
+  <a href="guestbook.html">Guestbook</a> |
+  <a href="gallery.html">Gallery</a>
+</nav>
+
+<h1>Special Messages Just for You 💌</h1>
+<h2 id="loveMsg">You are amazing! 🌸</h2>
+<button onclick="toggleMusic()">Play/Pause Music 🎵</button>
+
+<script src="script.js"></script>
+<script>
+createConfetti();
+const loveMessages = [
+  "You are my sunshine! ☀️",
+  "Forever yours 💕",
+  "Keep smiling, beautiful! 😊",
+  "You make every day magical! ✨",
+  "Happy Birthday, my love! 🎂",
+  "You are my heart ❤️",
+  "You light up my world 🌟"
+];
+startMessages("loveMsg", loveMessages);
+</script>
+</body>
+</html>

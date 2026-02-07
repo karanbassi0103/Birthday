@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pop the Balloons 🎈</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.balloon {
+  width: 60px; height: 80px;
+  background: red; border-radius: 50% 50% 50% 50%;
+  position: absolute; cursor: pointer;
+  transition: transform 0.2s;
+}
+</style>
+</head>
+<body>
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="countdown.html">Countdown</a> |
+  <a href="messages.html">Messages</a> |
+  <a href="balloons.html">Balloons</a> |
+  <a href="game.html">Game</a> |
+  <a href="guestbook.html">Guestbook</a> |
+  <a href="gallery.html">Gallery</a>
+</nav>
+
+<h1>Pop the Balloons! 🎈</h1>
+<p>Click on the balloons to pop them!</p>
+<button onclick="toggleMusic()">Play/Pause Music 🎵</button>
+
+<script src="script.js"></script>
+<script>
+function createBalloons(num=10){
+  for(let i=0;i<num;i++){
+    const b=document.createElement('div');
+    b.className='balloon';
+    b.style.left=Math.random()*window.innerWidth+'px';
+    b.style.top=Math.random()*window.innerHeight+'px';
+    b.style.background=`hsl(${Math.random()*360}, 100%, 50%)`;
+    b.onclick=function(){ this.remove(); spawnHeart({clientX:parseInt(this.style.left), clientY:parseInt(this.style.top)}) }
+    document.body.appendChild(b);
+  }
+}
+createConfetti();
+createBalloons(15);
+</script>
+</body>
+</html>

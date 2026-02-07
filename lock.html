@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+<link rel="stylesheet" href="style.css">
+<style>
+input {
+  padding: 12px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  width: 220px;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>💖 A Gift Made Just for You 💖</h1>
+  <p>Enter the secret word</p>
+
+  <input type="password" id="pass" placeholder="Password">
+  <br>
+  <a class="btn" onclick="check()">Enter</a>
+
+  <p id="error" style="color:red;margin-top:20px;"></p>
+</div>
+
+<script>
+function check() {
+  const password = "love"; // CHANGE THIS
+  const input = document.getElementById("pass").value;
+
+  if (input === password) {
+    window.location.href = "index.html";
+  } else {
+    document.getElementById("error").innerText = "Wrong password 💔";
+  }
+}
+</script>
+
+</body>
+</html>
